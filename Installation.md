@@ -18,7 +18,7 @@
 
 7. Navigate to the src folder. `cd src`
 
-8. Install all the packages and dependencies. `python -m pip install -r requirements`
+8. Install all the packages and dependencies. `python -m pip install -r requirements.txt`
 
 9. Migrate. `python manage.py migrate`
 
