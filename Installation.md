@@ -24,6 +24,8 @@
 
 - Linux/OSX: `python3 -m venv env`
 
+- Please note that `env` is the name of the folder where your virtual environment is stored. This can be named to whatever. However, in these steps, the virtual environment will be called `env`
+
 - Some versions of Debian and Ubuntu may have errors. Please refer to [this article](https://tutorial.djangogirls.org/en/django_installation/). 
 
 **6. Activate your virtual environment**
@@ -33,6 +35,8 @@
 - Windows: `env\Scripts\activate`
 
 - Linux/OSX: `source env/bin/activate`
+
+- You know you've activated your virtual environment when you see the prompt in your console is prefixed with `(env)`.
 
 **7. (Optional) Upgrade your pip**
 
