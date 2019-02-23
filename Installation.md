@@ -36,9 +36,7 @@
 
 **7. (Optional) Upgrade your pip**
 
-- Windows: `python -m pip install --upgrade pip`
-
-- Mac/Linux: `python3 -m pip install --upgrade pip`
+- `python -m pip install --upgrade pip`
 
 **8. Install all the packages and its dependencies**
 
