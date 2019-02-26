@@ -19,3 +19,11 @@ After upgrading the package, make sure you update the `requirements.txt` file by
 `pip freeze > requirements.txt` Make sure you in the folder where the requirements.txt is located.
 
 Afterwards, make sure you notify others.
+
+## I get the default Django CMS login
+
+You must have established a new database (project.db). If you have not yet, create a superuser in the command line:
+
+`python manage.py createsuperuser`
+
+Aftewards, run the server and login. Once you are logged in, create a new page called Home. This is the home page and will use the home template.
