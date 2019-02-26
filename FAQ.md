@@ -13,3 +13,9 @@ OR
 - Replace `package-name` with the name of the package, like `django`
 
 - Doing this will attempt to upgrade the package.
+
+After upgrading the package, make sure you update the `requirements.txt` file by:
+
+`pip freeze > requirements.txt` Make sure you in the folder where the requirements.txt is located.
+
+Afterwards, make sure you notify others.
