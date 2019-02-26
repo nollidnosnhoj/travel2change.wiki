@@ -44,7 +44,7 @@
 
 **8. Install all the packages and its dependencies**
 
-- `python -m install -r requirements.txt`.
+- `python -m pip install -r requirements.txt`.
 
 - If you having issues in this section, please refer to [this article](https://tutorial.djangogirls.org/en/django_installation/).
 
