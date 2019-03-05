@@ -48,17 +48,29 @@
 
 - If you having issues in this section, please refer to [this article](https://tutorial.djangogirls.org/en/django_installation/).
 
-**9. Run server**
+**9. Upload secrets.json file in the src folder**
+
+- The secrets.json file contains secret keys needed for the website to be functional.
+
+- You can obtain the secret key in the Google Drive folder. **DO NOT SHARE IT**
+
+**10. Migrate the database** _(Optional but recommended)_
+
+- You may not need to do this, but just for good measures.
+
+- In the terminal, insert `python manage.py migrate`. This will handle all the migrations in the project.
+
+**11. Run server**
 
 - `python manage.py runserver` 
 
-**10. (Optional) Create super user**
+**12. (Optional) Create super user**
 
 - `python manage.py createsuperuser`
 
 - Input your email address, first and last name, and password.
 
-**11. (Optional) Delete project.db file**
+**13. (Optional) Delete project.db file**
 
 - If you want to start with a fresh database, you can delete the database file, and type the command below to migrate database.
 
