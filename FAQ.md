@@ -27,3 +27,7 @@ You must have established a new database (project.db). If you have not yet, crea
 `python manage.py createsuperuser`
 
 Aftewards, run the server and login. Once you are logged in, create a new page called Home. This is the home page and will use the home template.
+
+## Why the secrets.json file?
+
+Eventually, we will start working with API keys that we want to keep secrets from the public. Also, the file will contain security keys that is very important to keep a secret. Of course, when we deploy the website, we will put these keys inside an environment variable. But for now, a secret json file will be sufficient. 
