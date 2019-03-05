@@ -31,3 +31,5 @@ Aftewards, run the server and login. Once you are logged in, create a new page c
 ## Why the secrets.json file?
 
 Eventually, we will start working with API keys that we want to keep secrets from the public. Also, the file will contain security keys that is very important to keep a secret. Of course, when we deploy the website, we will put these keys inside an environment variable. But for now, a secret json file will suffice.
+
+Without the secrets.json file, you will not be able to run the server. [Learn what to do with the secrets.json file here.](https://github.com/nollidnosnhoj/travel2change/wiki/Installation) *(Step 9)*
